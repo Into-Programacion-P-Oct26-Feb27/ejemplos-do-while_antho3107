@@ -28,18 +28,18 @@ public class Ejemplo05 {
         int resultado;
         // numero <-- 4
 
-            System.out.println("Ingrese el numero:");
-            numero = entrada.nextInt();
+        System.out.println("Ingrese el numero:");
+        numero = entrada.nextInt();
 
-            System.out.printf("Ingrese la potencia a multiplicar el %d\n", numero);
-            potencia = entrada.nextInt();
+        System.out.printf("Ingrese la potencia a multiplicar el %d\n", numero);
+        potencia = entrada.nextInt();
 
-            if (potencia > numero) {
-                System.out.println("No se puede ejecutar la operacion: "
-                        + "numero 4, potencia 3 por defecto");
-                numero = 4;
-                potencia = 3;
-            }
+        if (potencia > numero) {
+            System.out.println("No se puede ejecutar la operacion: "
+                    + "numero 4, potencia 3 por defecto");
+            numero = 4;
+            potencia = 3;
+        }
         resultado = 1;
 
         int contador = 1;
