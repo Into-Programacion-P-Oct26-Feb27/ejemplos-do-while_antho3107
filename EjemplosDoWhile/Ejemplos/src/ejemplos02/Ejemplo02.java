@@ -39,6 +39,11 @@ public class Ejemplo02 {
                     || (salida.equals("yes")) || (salida.equals("y"))) {
                 bandera = false;
             }
+            /*
+            Aqui se crea un condicional de cadana usando el OR 
+            lo que quiere decir esque se debe cumplir solo una alternativa 
+            para que entre al condicional 
+            */
         } while (bandera == true); // (bandera==true)
 
         System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
