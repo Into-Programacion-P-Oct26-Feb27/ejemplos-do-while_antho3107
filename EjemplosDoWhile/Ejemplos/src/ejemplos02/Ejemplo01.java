@@ -28,7 +28,7 @@ public class Ejemplo01 {
         int contador = 1;
         int suma = 0;
         do {
-            //informe = String.format("%s\n%d", informe, contador);
+            informe = String.format("%s\n%d", informe, contador);
             //informe = String.format("\n%d", contador);
             
             suma = suma + contador;
