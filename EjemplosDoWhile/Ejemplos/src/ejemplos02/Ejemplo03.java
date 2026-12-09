@@ -39,7 +39,7 @@ public class Ejemplo03 {
             }
 
         } while (bandera); // (bandera==true)
-        cadenaFinal = String.format("%s\nLa suma de notas es: %.2f\n",
+        cadenaFinal = String.format("%sLa suma de notas es: %.2f\n",
                 cadenaFinal, sumaNotas);
 
         System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
